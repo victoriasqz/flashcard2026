@@ -16,6 +16,7 @@ main {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    background-color: #7e3e1c;
 }
 
 .cartao { 
@@ -25,4 +26,18 @@ main {
 
 .cartao-imagem {
     width: 100%;
+}
+
+.cabecalho-link {
+color: #fff;
+text-decoration: none;
+}
+h1{
+color: #fff;
+font-size: 24px;
+}
+
+footer{background-color: #7e3e1c;
+padding: 15px, 25px ;
+color: #fff;
 }
